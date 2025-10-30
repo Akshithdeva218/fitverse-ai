@@ -1,0 +1,7 @@
+{
+  "name": "FitVerse AI",
+  "description": "A multi-screen fitness app powered by a voice-enabled conversational AI assistant that can talk to users, collect their personal details, and use that data to generate personalized fitness insights, workout plans, and meal recommendations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
